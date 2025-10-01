@@ -33,19 +33,31 @@ body {
   padding: 20px;
 }
 
-.login-container {
+
+.login-container,
+.signup-container {
   width: 100%;
   max-width: 420px;
   background: var(--surface-color);
   border-radius: var(--radius);
   box-shadow: var(--shadow-md);
-  padding: 28px;
+  padding: 20px;
   display: flex;
   flex-direction: column;
   gap: 12px;
   transition: var(--transition);
-  min-height: 600px; 
+
+  
+  margin: 0 auto;         
+  height: auto;          
+  min-height: unset;       
 }
+
+
+.divider {
+  margin: 15px 0;
+}
+
 
 .login-header {
   text-align: center;
@@ -218,11 +230,12 @@ form {
   body { 
     padding: 8px; 
   }
-  .login-container {
+  .login-container,
+  .signup-container {
     padding: 14px;
     max-width: 100%;
-    height: calc(100vh - 16px);
-    min-height: 0;
+    height: auto;        
+    min-height: unset;  
   }
   .logo { 
     width: 48px; 
@@ -240,7 +253,7 @@ form {
     gap: 10px;
     flex: 1 1 auto;
     min-height: 0;
-    overflow: hidden;
+    overflow: visible;  
   }
   .form-group { 
     margin-bottom: 8px; 
